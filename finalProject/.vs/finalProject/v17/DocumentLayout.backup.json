@@ -1,0 +1,623 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shishi\\source\\repos\\finalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalproject\\logandregform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalproject\\logandregform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\StudentForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\StudentForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalproject\\lecturerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalproject\\lecturerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\LecturerForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\LecturerForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\users.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\users.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\heads.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\heads.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalproject\\headform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalproject\\headform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\logAndRegForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\logAndRegForm.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\logAndRegForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadOfDepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\HeadOfDepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\University.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\University.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Lecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\Lecturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\HeadForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TAForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\TAForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\LecturerForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\LecturerForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\StudentForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\StudentForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\HeadForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TAForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\TAForm.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\Enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\lecturers.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\lecturers.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\Person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\students.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\students.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Catalogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\Catalogs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Track.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\Track.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\ITeacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\ITeacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\tracks.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\tracks.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\courses.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\courses.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TA.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\TA.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\Course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\Message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\tas.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalProject\\tas.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalproject\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalproject\\studentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\shishi\\source\\repos\\finalProject\\finalproject\\taform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:finalproject\\taform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HeadForm.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\HeadForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadForm.cs",
+              "RelativeToolTip": "finalProject\\HeadForm.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowDAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:10:08.219Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TAForm.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TAForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\TAForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TAForm.cs",
+              "RelativeToolTip": "finalProject\\TAForm.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:09:22.682Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LecturerForm.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\LecturerForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\LecturerForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\LecturerForm.cs",
+              "RelativeToolTip": "finalProject\\LecturerForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:08:18.794Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StudentForm.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\StudentForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\StudentForm.cs",
+              "RelativeToolTip": "finalProject\\StudentForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T12:01:49.949Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HeadForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadForm.Designer.cs",
+              "RelativeDocumentMoniker": "finalProject\\HeadForm.Designer.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadForm.Designer.cs",
+              "RelativeToolTip": "finalProject\\HeadForm.Designer.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAQwPsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:10:41.802Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TAForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TAForm.Designer.cs",
+              "RelativeDocumentMoniker": "finalProject\\TAForm.Designer.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TAForm.Designer.cs",
+              "RelativeToolTip": "finalProject\\TAForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:09:43.487Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LecturerForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\LecturerForm.Designer.cs",
+              "RelativeDocumentMoniker": "finalProject\\LecturerForm.Designer.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\LecturerForm.Designer.cs",
+              "RelativeToolTip": "finalProject\\LecturerForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:08:04.444Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\StudentForm.Designer.cs",
+              "RelativeDocumentMoniker": "finalProject\\StudentForm.Designer.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\StudentForm.Designer.cs",
+              "RelativeToolTip": "finalProject\\StudentForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T13:04:41.72Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HeadForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\HeadForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadForm.cs [Design]",
+              "RelativeToolTip": "finalProject\\HeadForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T21:02:15.734Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "logAndRegForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\logAndRegForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.cs [Design]",
+              "RelativeToolTip": "finalProject\\logAndRegForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T15:07:16.432Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LecturerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\LecturerForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\LecturerForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\LecturerForm.cs [Design]",
+              "RelativeToolTip": "finalProject\\LecturerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T21:04:24.345Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "logAndRegForm.resx",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.resx",
+              "RelativeDocumentMoniker": "finalProject\\logAndRegForm.resx",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.resx",
+              "RelativeToolTip": "finalProject\\logAndRegForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-07-30T21:18:55.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "logAndRegForm.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\logAndRegForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.cs",
+              "RelativeToolTip": "finalProject\\logAndRegForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T15:15:39.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Program.cs",
+              "RelativeDocumentMoniker": "finalProject\\Program.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Program.cs",
+              "RelativeToolTip": "finalProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T23:03:56.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HeadOfDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadOfDepartment.cs",
+              "RelativeDocumentMoniker": "finalProject\\HeadOfDepartment.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\HeadOfDepartment.cs",
+              "RelativeToolTip": "finalProject\\HeadOfDepartment.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAgwNIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T00:04:19.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "users.txt",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\users.txt",
+              "RelativeDocumentMoniker": "finalProject\\users.txt",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\users.txt",
+              "RelativeToolTip": "finalProject\\users.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-18T14:30:16.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "heads.txt",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\heads.txt",
+              "RelativeDocumentMoniker": "finalProject\\heads.txt",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\heads.txt",
+              "RelativeToolTip": "finalProject\\heads.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-30T19:47:31.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "University.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\University.cs",
+              "RelativeDocumentMoniker": "finalProject\\University.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\University.cs",
+              "RelativeToolTip": "finalProject\\University.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAgwGQBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T22:13:51.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Lecturer.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Lecturer.cs",
+              "RelativeDocumentMoniker": "finalProject\\Lecturer.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Lecturer.cs",
+              "RelativeToolTip": "finalProject\\Lecturer.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwEIAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T00:04:09.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "logAndRegForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.Designer.cs",
+              "RelativeDocumentMoniker": "finalProject\\logAndRegForm.Designer.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\logAndRegForm.Designer.cs",
+              "RelativeToolTip": "finalProject\\logAndRegForm.Designer.cs",
+              "ViewState": "AgIAAB4EAAAAAAAAAAAgwDcEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T15:15:20.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "lecturers.txt",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\lecturers.txt",
+              "RelativeDocumentMoniker": "finalProject\\lecturers.txt",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\lecturers.txt",
+              "RelativeToolTip": "finalProject\\lecturers.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-27T21:46:58.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Enums.cs",
+              "RelativeDocumentMoniker": "finalProject\\Enums.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Enums.cs",
+              "RelativeToolTip": "finalProject\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T14:49:41.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Person.cs",
+              "RelativeDocumentMoniker": "finalProject\\Person.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Person.cs",
+              "RelativeToolTip": "finalProject\\Person.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T23:03:16.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Student.cs",
+              "RelativeDocumentMoniker": "finalProject\\Student.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Student.cs",
+              "RelativeToolTip": "finalProject\\Student.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwCoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T23:48:07.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "students.txt",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\students.txt",
+              "RelativeDocumentMoniker": "finalProject\\students.txt",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\students.txt",
+              "RelativeToolTip": "finalProject\\students.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-27T22:45:07.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Catalogs.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Catalogs.cs",
+              "RelativeDocumentMoniker": "finalProject\\Catalogs.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Catalogs.cs",
+              "RelativeToolTip": "finalProject\\Catalogs.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowIsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T14:54:14.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Track.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Track.cs",
+              "RelativeDocumentMoniker": "finalProject\\Track.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Track.cs",
+              "RelativeToolTip": "finalProject\\Track.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T00:13:25.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ITeacher.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\ITeacher.cs",
+              "RelativeDocumentMoniker": "finalProject\\ITeacher.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\ITeacher.cs",
+              "RelativeToolTip": "finalProject\\ITeacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T00:31:09.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "tracks.txt",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\tracks.txt",
+              "RelativeDocumentMoniker": "finalProject\\tracks.txt",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\tracks.txt",
+              "RelativeToolTip": "finalProject\\tracks.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-28T20:19:54.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "courses.txt",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\courses.txt",
+              "RelativeDocumentMoniker": "finalProject\\courses.txt",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\courses.txt",
+              "RelativeToolTip": "finalProject\\courses.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-27T21:47:27.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "TA.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TA.cs",
+              "RelativeDocumentMoniker": "finalProject\\TA.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TA.cs",
+              "RelativeToolTip": "finalProject\\TA.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADgvygAAACAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T23:57:53.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Course.cs",
+              "RelativeDocumentMoniker": "finalProject\\Course.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Course.cs",
+              "RelativeToolTip": "finalProject\\Course.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAowBoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T00:11:39.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Message.cs",
+              "RelativeDocumentMoniker": "finalProject\\Message.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\Message.cs",
+              "RelativeToolTip": "finalProject\\Message.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAwwDkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T15:05:20.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "tas.txt",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\tas.txt",
+              "RelativeDocumentMoniker": "finalProject\\tas.txt",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\tas.txt",
+              "RelativeToolTip": "finalProject\\tas.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-27T21:46:37.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StudentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\StudentForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\StudentForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\StudentForm.cs [Design]",
+              "RelativeToolTip": "finalProject\\StudentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T21:05:43.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TAForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TAForm.cs",
+              "RelativeDocumentMoniker": "finalProject\\TAForm.cs",
+              "ToolTip": "C:\\Users\\shishi\\source\\repos\\finalProject\\finalProject\\TAForm.cs [Design]",
+              "RelativeToolTip": "finalProject\\TAForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T21:03:20.25Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

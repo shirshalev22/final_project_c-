@@ -1,0 +1,6 @@
+ofirlevi,Ofir1234,321565874,HeadOfDepartment
+ronit,Ronit963,326596325,Lecturer
+adibiton,Adi6789,324568714,Student
+dankadosh,Dan5566,325832698,TA
+hilanoga,Hila2001,325623938,Student
+daniel,Daniel03,326741258,Student

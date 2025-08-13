@@ -1,0 +1,57 @@
+Course: OOP | Credits: 4 | Students: 
+Course: Data Structures | Credits: 4 | Students: 
+Course: Algorithms | Credits: 4 | Students: 
+Course: Software Design | Credits: 3 | Students: 
+Course: Databases | Credits: 3 | Students: 
+Course: Network Security | Credits: 4 | Students: 
+Course: Ethical Hacking | Credits: 4 | Students: 
+Course: Encryption | Credits: 3 | Students: 
+Course: Cyber Defense | Credits: 3 | Students: 
+Course: Malware Analysis | Credits: 3 | Students: 
+Course: Diagnosis | Credits: 3 | Students: 
+Course: Therapy Techniques | Credits: 3 | Students: 
+Course: Abnormal Psychology | Credits: 3 | Students: 
+Course: Clinical Internship | Credits: 4 | Students: 
+Course: HR Practices | Credits: 3 | Students: 
+Course: Organizational Behavior | Credits: 3 | Students: 
+Course: Workplace Motivation | Credits: 3 | Students: 
+Course: Genomics | Credits: 3 | Students: 
+Course: Data Analysis | Credits: 3 | Students: 
+Course: Python for Biology | Credits: 3 | Students: 
+Course: Computational Biology | Credits: 4 | Students: 
+Course: Cell Biology | Credits: 3 | Students: 324568714;325832698;325623938;326741258
+Course: Lab Techniques | Credits: 3 | Students: 324568714;325832698;325623938;326741258
+Course: Microbiology | Credits: 3 | Students: 324568714;325832698;325623938;326741258
+Course: Molecular Biology | Credits: 4 | Students: 324568714;325832698;325623938;326741258
+Course: Educational Software | Credits: 3 | Students: 
+Course: Pedagogy | Credits: 3 | Students: 
+Course: EdTech Tools | Credits: 3 | Students: 
+Course: Digital Classrooms | Credits: 3 | Students: 
+Course: Inclusive Teaching | Credits: 3 | Students: 
+Course: Learning Disabilities | Credits: 3 | Students: 
+Course: Behavioral Strategies | Credits: 3 | Students: 
+Course: Finance | Credits: 3 | Students: 
+Course: Marketing | Credits: 3 | Students: 
+Course: Strategy | Credits: 3 | Students: 
+Course: Economics | Credits: 3 | Students: 
+Course: Project Management | Credits: 3 | Students: 
+Course: Financial Accounting | Credits: 3 | Students: 
+Course: Auditing | Credits: 3 | Students: 
+Course: Tax Law | Credits: 3 | Students: 
+Course: ERP Systems | Credits: 3 | Students: 
+Course: Criminal Procedure | Credits: 3 | Students: 
+Course: Evidence | Credits: 3 | Students: 
+Course: Criminology | Credits: 3 | Students: 
+Course: Case Law | Credits: 3 | Students: 
+Course: International Relations | Credits: 3 | Students: 
+Course: UN Law | Credits: 3 | Students: 
+Course: Human Rights | Credits: 3 | Students: 
+Course: Conflict Resolution | Credits: 3 | Students: 
+Course: Physiology | Credits: 3 | Students: 
+Course: Diagnostics | Credits: 3 | Students: 
+Course: Pharmacology | Credits: 3 | Students: 
+Course: Internal Organs | Credits: 3 | Students: 
+Course: Anatomy | Credits: 3 | Students: 
+Course: Surgical Tools | Credits: 3 | Students: 
+Course: Operating Room Safety | Credits: 3 | Students: 
+Course: Post-Op Care | Credits: 3 | Students: 

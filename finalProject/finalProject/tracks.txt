@@ -1,0 +1,14 @@
+TrackType:SoftwareEngineering|Courses:OOP;Data Structures;Algorithms;Software Design;Databases|Students:|TAs:|Lecturers:|TotalCredits:18
+TrackType:Cybersecurity|Courses:Network Security;Ethical Hacking;Encryption;Cyber Defense;Malware Analysis|Students:|TAs:|Lecturers:|TotalCredits:17
+TrackType:ClinicalPsychology|Courses:Diagnosis;Therapy Techniques;Abnormal Psychology;Clinical Internship|Students:|TAs:|Lecturers:|TotalCredits:13
+TrackType:OrganizationalPsychology|Courses:HR Practices;Organizational Behavior;Workplace Motivation|Students:|TAs:|Lecturers:|TotalCredits:9
+TrackType:Bioinformatics|Courses:Genomics;Data Analysis;Python for Biology;Computational Biology|Students:|TAs:|Lecturers:|TotalCredits:13
+TrackType:BiologyResearch|Courses:Cell Biology;Lab Techniques;Microbiology;Molecular Biology|Students:324568714;325623938;326741258|TAs:325832698|Lecturers:|TotalCredits:13
+TrackType:EducationTech|Courses:Educational Software;Pedagogy;EdTech Tools;Digital Classrooms|Students:|TAs:|Lecturers:|TotalCredits:12
+TrackType:SpecialEducation|Courses:Inclusive Teaching;Learning Disabilities;Behavioral Strategies|Students:|TAs:|Lecturers:|TotalCredits:9
+TrackType:BusinessManagement|Courses:Finance;Marketing;Strategy;Economics;Project Management|Students:|TAs:|Lecturers:|TotalCredits:15
+TrackType:Accounting|Courses:Financial Accounting;Auditing;Tax Law;ERP Systems|Students:|TAs:|Lecturers:|TotalCredits:12
+TrackType:CriminalLaw|Courses:Criminal Procedure;Evidence;Criminology;Case Law|Students:|TAs:|Lecturers:|TotalCredits:12
+TrackType:InternationalLaw|Courses:International Relations;UN Law;Human Rights;Conflict Resolution|Students:|TAs:|Lecturers:|TotalCredits:12
+TrackType:InternalMedicine|Courses:Physiology;Diagnostics;Pharmacology;Internal Organs|Students:|TAs:|Lecturers:|TotalCredits:12
+TrackType:Surgery|Courses:Anatomy;Surgical Tools;Operating Room Safety;Post-Op Care|Students:|TAs:|Lecturers:|TotalCredits:12

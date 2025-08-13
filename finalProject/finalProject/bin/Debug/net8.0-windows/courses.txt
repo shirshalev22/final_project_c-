@@ -1,0 +1,3 @@
+Course: Data Analysis | Credits: 0 | Students: 
+Course: Computational Biology | Credits: 0 | Students: 
+Course: Cell Biology | Credits: 0 | Students: 
